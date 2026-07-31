@@ -1,0 +1,7 @@
+app/
+pyproject.toml
+requirements.txt
+__pycache__/
+*.pyc
+.env
+venv/
