@@ -1,0 +1,9 @@
+{
+  "node": {
+    "version": "16.x"
+  },
+  "generator": "3",
+  "build": "vite build",
+  "development": "vite dev",
+  "remoteCacheName": "fincose-preview-jonathan-jager"
+}
