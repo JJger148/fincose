@@ -58,6 +58,31 @@ Every activity is represented as:
 - Information Content Entities: Accounting Policy, Close Checklist, Journal Entry, Reconciliation Report, Variance Explanation, Approval Record, Audit Evidence
 - Temporal Entities: Fiscal Period, Close Window, Task Deadline
 
+### 1.5 Performance OS Integration
+
+**BFO-Grounded Personal Productivity System**
+
+Integrated from [performance-os](https://github.com/JJger148/performance-os) with 22 researched principles:
+
+**7 Process Classes:**
+- `deep_work` - Distraction-free, cognitively demanding work (Blue)
+- `admin` - Shallow, logistical, low-cognitive-demand tasks (Gray)
+- `ritual` - Fixed-structure recurring process (Green)
+- `recovery` - Deliberate rest, exercise, unstructured time (Teal)
+- `social` - Meetings, family time, friends (Orange)
+- `learning` - Reading, study, deliberate skill acquisition (Purple)
+- `transition` - Buffer between context switches (Pink)
+
+**Key Principles Applied:**
+- Parkinson's Law & Time Boxing (hard boundaries)
+- Time Blocking & Calendar Theming
+- Deep Work Philosophies
+- Shallow Work Batching & Buffers
+- Morning & Shutdown Rituals
+- Weekly & Quarterly Review
+- Energy Management & Circadian Scheduling
+- Role Balance & Lead Measures
+
 ### 2. Semantic Calendar System
 
 Each calendar item references ontology objects:
