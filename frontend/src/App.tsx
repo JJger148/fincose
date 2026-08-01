@@ -1,11 +1,11 @@
 import { BrowserRouter, Routes, Route, Link, useLocation } from 'react-router-dom'
-import { LayoutDashboard, Calendar, Users, Bot, Shield, FileText, Activity, Zap } from 'lucide-react'
+import { LayoutDashboard, Calendar, Bot, Shield, FileText, Activity, Sparkles } from 'lucide-react'
 import Dashboard from './pages/Dashboard'
 import CalendarPage from './pages/Calendar'
 import AgentsPage from './pages/Agents'
 import GovernancePage from './pages/Governance'
 import WorkflowsPage from './pages/Workflows'
-import { PerformanceOSCalendar } from './pages/PerformanceOS'
+import { WorkflowStudio } from './pages/WorkflowStudio'
 import clsx from 'clsx'
 
 function Navigation() {
@@ -14,7 +14,7 @@ function Navigation() {
   const navItems = [
     { path: '/', label: 'Dashboard', icon: LayoutDashboard },
     { path: '/calendar', label: 'Calendar', icon: Calendar },
-    { path: '/performance', label: 'Performance OS', icon: Zap },
+    { path: '/workflow-studio', label: 'AI Workflows', icon: Sparkles },
     { path: '/agents', label: 'AI Agents', icon: Bot },
     { path: '/workflows', label: 'Workflows', icon: Activity },
     { path: '/governance', label: 'Governance', icon: Shield },
@@ -80,7 +80,7 @@ function App() {
           <Routes>
             <Route path="/" element={<Dashboard />} />
             <Route path="/calendar" element={<CalendarPage />} />
-            <Route path="/performance" element={<PerformanceOSCalendar />} />
+            <Route path="/workflow-studio" element={<WorkflowStudio />} />
             <Route path="/agents" element={<AgentsPage />} />
             <Route path="/workflows" element={<WorkflowsPage />} />
             <Route path="/governance" element={<GovernancePage />} />
